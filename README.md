@@ -28,6 +28,12 @@ documentation, skills, configuration examples and tests where applicable.
 - `skills/awesome-chatgpt-search/SKILL.md`
 - `skills/polish-client-work/SKILL.md`
 
+## Standalone addition
+
+- [AF Portfolio Production](skills/af-portfolio-production/SKILL.md) — evidence-backed case studies, responsive portfolio design and visual QA. [Optional toolchain](skills/af-portfolio-production/references/toolchain.md).
+
+The standalone skill is available directly from source; the existing nine-skill ZIP remains unchanged.
+
 ## Important
 
 This is a portable toolkit, not automatic model training or a promise to launch
